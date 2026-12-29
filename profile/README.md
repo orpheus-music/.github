@@ -1,26 +1,37 @@
+<p align="center">
+  <img src="https://orpheusbot.app/brand/orpheus-share.png" alt="Orpheus Music, a music bot for Discord" width="100%">
+</p>
+
 # Orpheus Music
 
-**A Discord music bot where every song is free to play, always.**
+Orpheus is a music bot for Discord. Paste a link or type a song name and it joins your voice channel and plays it.
 
-Orpheus Music ([orpheusbot.app](https://orpheusbot.app)) plays music in your Discord server. Paste a link or type a song name and it plays in your voice channel. It is built by Glex.
+[Add Orpheus](https://orpheusbot.app/invite) · [Website](https://orpheusbot.app) · [Docs](https://orpheusbot.app/docs) · [Status](https://orpheusbot.app/status) · [Support server](https://orpheusbot.app/discord/github)
 
-Orpheus Music (orpheusbot.app) is not affiliated with other bots or projects called Orpheus.
+## What it plays
 
-## Facts
+- Links from Spotify, Deezer, SoundCloud, Bandcamp, Vimeo and Audius.
+- Links from Apple Music, Amazon Music, Audiomack, Shazam, JioSaavn and Last.fm. Orpheus reads the song from the link and plays a matching copy.
+- Radio streams and direct links to audio files.
+- 130 stations by mood, genre, scene, decade and country chart, plus live internet radio.
 
-- Plays links from Spotify, Deezer, SoundCloud, Bandcamp, Vimeo and Audius, plus direct radio-stream and audio-file links.
-- Reads Apple Music, Amazon Music, Audiomack, Shazam, JioSaavn, Genius and Last.fm links for the song, then plays a matching copy.
-- 130 radio stations by mood, genre, scene, decade and country chart, plus live internet radio.
-- 50 saved playlists per person, 500 songs each. Export any playlist as a CSV, text or M3U file.
-- A queue of up to 5,000 tracks per server, 7 filter presets, lyrics, autoplay, 24/7 mode and a web dashboard.
-- Does not need the Administrator permission.
+## What it does
 
-## Links
+- **Dashboard.** Search for songs, change the queue or start a station, on a computer or a phone.
+- **24/7.** Turn it on and Orpheus stays in the channel when everyone leaves. Free in every server.
+- **Playlists.** 50 per person, 500 songs in each. You can export any of them as CSV, text or M3U.
+- **Queue.** Up to 5,000 songs per server.
+- **Lyrics, autoplay and 7 filters**, including Bass boost, Nightcore and 8D.
+- **Permissions.** Orpheus doesn't need Administrator.
 
-- Add it to a server: https://orpheusbot.app/invite
-- Docs: https://orpheusbot.app/docs
-- Live status: https://orpheusbot.app/status
-- Compared with other bots, every fact sourced: https://orpheusbot.app/compare
-- Discord App Directory: https://discord.com/application-directory/1545508372692992000
-- Support server: https://discord.gg/C4rjx568rT
-- Support email: support@orpheusbot.app
+## On GitHub
+
+The bot's code is private. What we publish here:
+
+- [open-data](https://github.com/orpheus-music/open-data): Discord music bots compared, with a source and a date for every answer. CC BY 4.0.
+
+## Help
+
+Ask in the [support server](https://orpheusbot.app/discord/github) or write to support@orpheusbot.app.
+
+Orpheus Music is built by Glex. It isn't connected to other bots or projects called Orpheus.
